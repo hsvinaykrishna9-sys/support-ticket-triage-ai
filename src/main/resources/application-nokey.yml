@@ -1,0 +1,12 @@
+# PostgreSQL + pgvector without a Gemini key: keyword triage engine and offline hashing embeddings
+# (768 dimensions, same as the Gemini setup). Useful to try the database setup before adding a key.
+spring:
+  autoconfigure:
+    exclude:
+      - org.springframework.ai.model.google.genai.autoconfigure.chat.GoogleGenAiChatAutoConfiguration
+      - org.springframework.ai.model.google.genai.autoconfigure.embedding.GoogleGenAiEmbeddingConnectionAutoConfiguration
+      - org.springframework.ai.model.google.genai.autoconfigure.embedding.GoogleGenAiTextEmbeddingAutoConfiguration
+
+triage:
+  engine: rules
+  embeddings: hashing

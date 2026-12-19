@@ -1,0 +1,290 @@
+[
+ {
+  "subject": "Charged twice for the same order",
+  "body": "I placed one order but my card statement shows two debits of the same amount. Please fix this.",
+  "customerEmail": "ananya.k@example.com",
+  "orderNumber": null,
+  "category": "BILLING",
+  "priority": "HIGH",
+  "resolution": "Confirmed duplicate authorisation with the payment gateway; the second debit was a pending hold that was voided. Shared the gateway reference and told the customer it drops off in 5-7 working days."
+ },
+ {
+  "subject": "UPI payment failed but money deducted",
+  "body": "My UPI payment showed failed on your site but the amount was debited from my bank account.",
+  "customerEmail": "rahul.verma@example.com",
+  "orderNumber": null,
+  "category": "BILLING",
+  "priority": "HIGH",
+  "resolution": "Checked the gateway: payment marked failed, auto-reversal initiated. Shared the UPI reference number; the bank returns the money within 3-5 working days."
+ },
+ {
+  "subject": "Need GST invoice for my purchase",
+  "body": "Please send a GST invoice with my company GSTIN for my last order.",
+  "customerEmail": "ops@zenithretail.example.com",
+  "orderNumber": null,
+  "category": "BILLING",
+  "priority": "LOW",
+  "resolution": "Regenerated the invoice with the customer's GSTIN from the account settings page and emailed the PDF."
+ },
+ {
+  "subject": "Card declined at checkout",
+  "body": "My credit card keeps getting declined at checkout even though it works elsewhere.",
+  "customerEmail": "farah.s@example.com",
+  "orderNumber": null,
+  "category": "BILLING",
+  "priority": "MEDIUM",
+  "resolution": "Gateway showed the issuer declined for 3-D Secure timeout. Asked the customer to retry with OTP enabled; payment went through."
+ },
+ {
+  "subject": "Subscription renewed without notice",
+  "body": "My PRO plan renewed automatically and I was charged. I did not get any reminder email.",
+  "customerEmail": "arjun.n@example.com",
+  "orderNumber": null,
+  "category": "BILLING",
+  "priority": "MEDIUM",
+  "resolution": "Reminder email had bounced. Explained auto-renewal, offered a prorated refund as goodwill since the plan was unused, and turned off auto-renew at the customer's request."
+ },
+ {
+  "subject": "Unauthorized purchase on my account",
+  "body": "There is an order on my account that I did not make. I think someone has access to my account.",
+  "customerEmail": "ananya.k@example.com",
+  "orderNumber": null,
+  "category": "ACCOUNT",
+  "priority": "URGENT",
+  "resolution": "Locked the account, cancelled the unshipped order, forced a password reset and logged the device. Escalated to the fraud team; customer confirmed access restored."
+ },
+ {
+  "subject": "Order not delivered yet",
+  "body": "My order was supposed to arrive three days ago and the tracking has not updated.",
+  "customerEmail": "rahul.verma@example.com",
+  "orderNumber": null,
+  "category": "SHIPPING",
+  "priority": "HIGH",
+  "resolution": "Courier confirmed the parcel was held at the hub due to an address issue. Updated the landmark, delivery completed next day."
+ },
+ {
+  "subject": "Tracking number not working",
+  "body": "The tracking number in the email shows invalid on the courier website.",
+  "customerEmail": "ops@zenithretail.example.com",
+  "orderNumber": null,
+  "category": "SHIPPING",
+  "priority": "MEDIUM",
+  "resolution": "Courier systems take 24 hours to activate new AWBs. Shared the correct courier link; tracking worked the next morning."
+ },
+ {
+  "subject": "Package marked delivered but not received",
+  "body": "The app says my package was delivered but I never got it. Nobody at home received it.",
+  "customerEmail": "farah.s@example.com",
+  "orderNumber": null,
+  "category": "SHIPPING",
+  "priority": "HIGH",
+  "resolution": "Raised a proof-of-delivery request with the courier; it was left with the security guard. Customer collected it. Advised to add delivery instructions."
+ },
+ {
+  "subject": "Want to change delivery address",
+  "body": "I entered the wrong flat number. Can I change the address for my order?",
+  "customerEmail": "arjun.n@example.com",
+  "orderNumber": null,
+  "category": "SHIPPING",
+  "priority": "MEDIUM",
+  "resolution": "Order was not yet shipped, so the address was updated directly from the admin panel and the customer was informed."
+ },
+ {
+  "subject": "Delivery delayed for business order",
+  "body": "Our enterprise order for store fixtures is delayed and our store launch is this week.",
+  "customerEmail": "ananya.k@example.com",
+  "orderNumber": null,
+  "category": "SHIPPING",
+  "priority": "URGENT",
+  "resolution": "Escalated to the logistics partner for priority handling and arranged a split shipment of the critical items, delivered before the launch."
+ },
+ {
+  "subject": "Refund not received after return",
+  "body": "I returned the item two weeks ago and still have not got my refund.",
+  "customerEmail": "rahul.verma@example.com",
+  "orderNumber": null,
+  "category": "REFUND",
+  "priority": "HIGH",
+  "resolution": "Return was received at the warehouse but QC was pending. Expedited QC and processed the refund; shared the bank reference number."
+ },
+ {
+  "subject": "How do I return a product?",
+  "body": "I want to return a pair of shoes that do not fit. How do I start a return?",
+  "customerEmail": "ops@zenithretail.example.com",
+  "orderNumber": null,
+  "category": "REFUND",
+  "priority": "LOW",
+  "resolution": "Shared the steps: My Orders, select item, Return, choose reason. Pickup is scheduled within 2 days and the refund is issued after quality check."
+ },
+ {
+  "subject": "Received damaged item, want refund",
+  "body": "The mixer grinder arrived with a cracked jar. I want my money back.",
+  "customerEmail": "farah.s@example.com",
+  "orderNumber": null,
+  "category": "REFUND",
+  "priority": "HIGH",
+  "resolution": "Asked for photos, approved a replacement-or-refund; customer chose refund, issued without requiring a return pickup."
+ },
+ {
+  "subject": "Refund amount is less than paid",
+  "body": "I got a refund but it is 200 rupees less than what I paid.",
+  "customerEmail": "arjun.n@example.com",
+  "orderNumber": null,
+  "category": "REFUND",
+  "priority": "MEDIUM",
+  "resolution": "Shipping fee is non-refundable for change-of-mind returns per policy. Explained the deduction with the policy link; customer accepted."
+ },
+ {
+  "subject": "Cannot log in, OTP not coming",
+  "body": "I am not receiving the login OTP on my phone so I cannot sign in.",
+  "customerEmail": "ananya.k@example.com",
+  "orderNumber": null,
+  "category": "ACCOUNT",
+  "priority": "HIGH",
+  "resolution": "SMS provider had a delay for that operator. Switched the customer to email OTP and confirmed the login worked."
+ },
+ {
+  "subject": "Account suspended without reason",
+  "body": "My account says suspended. I have not done anything wrong.",
+  "customerEmail": "rahul.verma@example.com",
+  "orderNumber": null,
+  "category": "ACCOUNT",
+  "priority": "HIGH",
+  "resolution": "Account was suspended after multiple chargebacks. Explained the reason, asked for documents, and reinstated it after review."
+ },
+ {
+  "subject": "Change email address on account",
+  "body": "I want to change the email on my account to my new work email.",
+  "customerEmail": "ops@zenithretail.example.com",
+  "orderNumber": null,
+  "category": "ACCOUNT",
+  "priority": "LOW",
+  "resolution": "Verified identity via OTP on the registered phone and updated the email; confirmation sent to both addresses."
+ },
+ {
+  "subject": "Locked out after too many attempts",
+  "body": "My account is locked after I typed the wrong password a few times.",
+  "customerEmail": "farah.s@example.com",
+  "orderNumber": null,
+  "category": "ACCOUNT",
+  "priority": "HIGH",
+  "resolution": "Lockout lasts 30 minutes; sent a password reset link so the customer could sign in immediately."
+ },
+ {
+  "subject": "Delete my account and data",
+  "body": "Please delete my account and all personal data you hold.",
+  "customerEmail": "arjun.n@example.com",
+  "orderNumber": null,
+  "category": "ACCOUNT",
+  "priority": "MEDIUM",
+  "resolution": "Confirmed the request via registered email, explained the 30-day deletion window, and scheduled deletion; no open orders."
+ },
+ {
+  "subject": "Website shows error 500 at checkout",
+  "body": "Every time I click Pay I get an error 500 page.",
+  "customerEmail": "ananya.k@example.com",
+  "orderNumber": null,
+  "category": "TECHNICAL",
+  "priority": "HIGH",
+  "resolution": "Known incident with the payments service at the time; resolved by engineering within the hour. Asked the customer to retry and confirmed no duplicate charge."
+ },
+ {
+  "subject": "App crashes on opening",
+  "body": "The Android app crashes as soon as I open it after the latest update.",
+  "customerEmail": "rahul.verma@example.com",
+  "orderNumber": null,
+  "category": "TECHNICAL",
+  "priority": "MEDIUM",
+  "resolution": "Bug in version 5.2.0 on Android 12; shared the workaround (clear cache) and the fix shipped in 5.2.1."
+ },
+ {
+  "subject": "Coupon code not applying",
+  "body": "The coupon from your email says invalid at checkout.",
+  "customerEmail": "ops@zenithretail.example.com",
+  "orderNumber": null,
+  "category": "TECHNICAL",
+  "priority": "LOW",
+  "resolution": "Coupon required a minimum cart value of 1,499. Explained the condition; customer added an item and it applied."
+ },
+ {
+  "subject": "Product images not loading",
+  "body": "Product pages show blank images on my laptop browser.",
+  "customerEmail": "farah.s@example.com",
+  "orderNumber": null,
+  "category": "TECHNICAL",
+  "priority": "LOW",
+  "resolution": "CDN issue in one region, fixed by engineering. Asked the customer to hard refresh."
+ },
+ {
+  "subject": "Enterprise dashboard not loading",
+  "body": "Our team cannot open the bulk order dashboard; it keeps spinning. This blocks our procurement team.",
+  "customerEmail": "arjun.n@example.com",
+  "orderNumber": null,
+  "category": "TECHNICAL",
+  "priority": "URGENT",
+  "resolution": "Session token issue for SSO users after a deploy. Engineering rolled back; dashboard restored. Shared the incident summary with the account manager."
+ },
+ {
+  "subject": "Order cancelled automatically",
+  "body": "My order got cancelled automatically, I did not cancel it.",
+  "customerEmail": "ananya.k@example.com",
+  "orderNumber": null,
+  "category": "SHIPPING",
+  "priority": "MEDIUM",
+  "resolution": "Order was auto-cancelled because the pincode became non-serviceable for that seller. Refunded in full and suggested an alternative seller."
+ },
+ {
+  "subject": "Wrong item delivered",
+  "body": "I ordered a blue kurta in size M but received a red one in size L.",
+  "customerEmail": "rahul.verma@example.com",
+  "orderNumber": null,
+  "category": "REFUND",
+  "priority": "MEDIUM",
+  "resolution": "Arranged a free exchange pickup and shipped the correct item at no cost."
+ },
+ {
+  "subject": "Feature request: wishlist sharing",
+  "body": "It would be great to share my wishlist with family.",
+  "customerEmail": "ops@zenithretail.example.com",
+  "orderNumber": null,
+  "category": "OTHER",
+  "priority": "LOW",
+  "resolution": "Logged the feature request with the product team and thanked the customer."
+ },
+ {
+  "subject": "Question about warranty",
+  "body": "Does the laptop I bought come with an international warranty?",
+  "customerEmail": "farah.s@example.com",
+  "orderNumber": null,
+  "category": "OTHER",
+  "priority": "LOW",
+  "resolution": "Shared the manufacturer's warranty terms: India-only warranty for this model; brand service centre list attached."
+ },
+ {
+  "subject": "Charged for cancelled order",
+  "body": "I cancelled my order before it shipped but I was still charged.",
+  "customerEmail": "arjun.n@example.com",
+  "orderNumber": null,
+  "category": "REFUND",
+  "priority": "HIGH",
+  "resolution": "Refund had been initiated but was stuck at the gateway. Re-triggered the refund and shared the reference; credited in 3 days."
+ },
+ {
+  "subject": "Invoice shows wrong billing name",
+  "body": "My invoice has my old company name. Please correct it.",
+  "customerEmail": "ananya.k@example.com",
+  "orderNumber": null,
+  "category": "BILLING",
+  "priority": "LOW",
+  "resolution": "Updated the billing profile and reissued the invoice with the correct name."
+ },
+ {
+  "subject": "Payment taken but order not placed",
+  "body": "Money was debited but I do not see any order in my account.",
+  "customerEmail": "rahul.verma@example.com",
+  "orderNumber": null,
+  "category": "BILLING",
+  "priority": "HIGH",
+  "resolution": "Gateway confirmed success but the order webhook failed. Created the order manually from the payment record and informed the customer."
+ }
+]
